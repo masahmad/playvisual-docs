@@ -72,7 +72,7 @@ The **gSheets** tab in the playlist editor (and the **Google Sheets** page) list
 |---|---|
 | You edit a cell, with live updates switched on | within a few seconds |
 | Live updates not switched on for that spreadsheet | within about 15 minutes |
-| A value that changes **by itself** through a formula (for example `GOOGLEFINANCE` prices, `IMPORTRANGE`, `IMPORTDATA`) | within about 15 minutes: Google only reports edits made by a person |
+| A value that changes **by itself** through a formula (for example `GOOGLEFINANCE` prices, `IMPORTRANGE`, `IMPORTDATA`, `NOW()`) | within about 2–4 minutes: PlayVisual spots these tabs itself and re-reads them every 2 minutes (marked **↻ every 2 min** in the gSheets tab) |
 
 Screens keep playing while this happens; the new content appears without a page reload. Some widgets (for example the
 double marquee) show new content the next time their slide comes round.
@@ -85,6 +85,6 @@ double marquee) show new content the next time their slide comes round.
 |---|---|
 | The widget is empty | A tab is selected in **Select Sheet**; the tab's first row has the column names the widget expects (see the check in step 4); the tab isn't empty |
 | Edits take minutes to appear | The spreadsheet's **Live updates** status in the gSheets tab; then **PlayVisual → Test Live Updates** in the spreadsheet. If the **PlayVisual** menu is missing, reload the spreadsheet |
-| Prices or other formula values are slow to change | Expected: formulas don't count as edits (see the table above) |
+| Prices or other formula values are slow to change | Up to a few minutes is expected (see the table above). A tab marked **↻ every 2 min** is being refreshed; a new tab is checked within a day |
 | A new tab isn't in **Select Sheet** | Ask your Superadmin to click **Sync New Tabs** on the client page |
 | The client can't open the spreadsheet | The client's email address must be a Google account; ask your Superadmin to check the address on the client page |
