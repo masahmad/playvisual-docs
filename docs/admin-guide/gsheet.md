@@ -56,6 +56,10 @@ the client page.
 The **gSheets** tab in the playlist editor (and the **Google Sheets** page) lists each client's spreadsheets and tabs:
 
 - **Usage:** how many widgets use each tab, and which playlists they are in. Unused tabs are marked **Unused**.
+- **Live updates** for each spreadsheet (hover for what to do):
+    - **⚡ Live · 5 min ago** — live updates work;
+    - **⚠ Old script** — the spreadsheet still has an older PlayVisual script: ask your Superadmin to update it;
+    - **Live updates: off** — not switched on yet: open the spreadsheet → **PlayVisual → Enable Live Updates**.
 - **Remove** an unused tab from PlayVisual's list (the tab itself stays in Google Sheets).
 - **Share with people:** give an admin or moderator of the client edit access to the spreadsheet. Their email
   address must be verified first.
@@ -80,7 +84,7 @@ double marquee) show new content the next time their slide comes round.
 | Problem | What to check |
 |---|---|
 | The widget is empty | A tab is selected in **Select Sheet**; the tab's first row has the column names the widget expects (see the check in step 4); the tab isn't empty |
-| Edits take minutes to appear | Live updates are switched on: **PlayVisual → Test Live Updates** in the spreadsheet. If the **PlayVisual** menu is missing, reload the spreadsheet |
+| Edits take minutes to appear | The spreadsheet's **Live updates** status in the gSheets tab; then **PlayVisual → Test Live Updates** in the spreadsheet. If the **PlayVisual** menu is missing, reload the spreadsheet |
 | Prices or other formula values are slow to change | Expected: formulas don't count as edits (see the table above) |
 | A new tab isn't in **Select Sheet** | Ask your Superadmin to click **Sync New Tabs** on the client page |
 | The client can't open the spreadsheet | The client's email address must be a Google account; ask your Superadmin to check the address on the client page |
