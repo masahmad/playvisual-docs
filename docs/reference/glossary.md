@@ -38,8 +38,9 @@ A unique code displayed on screen when a Player first connects, used to identify
 **Form View**
 The primary configuration panel for a widget — a schema-driven form with conditional field visibility.
 
-**GSheet / Google Sheet widget**
-A widget that fetches live data from a connected Google Spreadsheet.
+**GSheet / Google Sheet**
+A client's Google spreadsheet used as a widget's data source: each widget reads one tab, and screens update when the
+sheet is edited. See [Google Sheets](../admin-guide/gsheet.md).
 
 **Global Library**
 A pool of media assets shared across all clients, managed by Superadmins.

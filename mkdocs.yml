@@ -71,7 +71,7 @@ nav:
     - Playlists & Templates: admin-guide/playlists.md
     - Generating Playlists with AI: admin-guide/ai-playlists.md
     - Widget Configuration: admin-guide/widgets.md
-    - Google Sheets Integration: admin-guide/gsheet.md
+    - Google Sheets: admin-guide/gsheet.md
     - Settings: admin-guide/settings.md
 
   - Media Library:

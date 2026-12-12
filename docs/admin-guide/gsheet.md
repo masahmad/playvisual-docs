@@ -1,59 +1,86 @@
-# Google Sheets Integration
+# Google Sheets
 
-The **Google Sheet widget** can pull live data from a Google Spreadsheet and display it on a template, updating automatically as the sheet changes.
+Many widgets (tables, tickers, carousels, charts, clocks and more) can take their content from a **Google Sheet**
+instead of typing it into the widget. Edit the sheet, and the screens playing it update.
 
 ---
 
 ## How it works
 
-1. You connect a Google Sheet to PlayVisual using a **service account credential**
-2. The widget fetches data from a named sheet/tab via the Google Sheets API
-3. Data is refreshed at a configurable interval and pushed to connected players
+- Each client gets **its own Google spreadsheet**, set up by PlayVisual and shared with the client's email address.
+  A client can have up to three spreadsheets.
+- A spreadsheet has **tabs**. Each widget reads one tab, so one spreadsheet can feed many widgets: a stock list on
+  one tab, a menu on another, opening times on a third.
+- When someone edits a tab, the screens showing it **update within a few seconds** (once live updates are switched
+  on, see below).
 
 ---
 
-## Setting up a GSheet credential
+## Getting a spreadsheet for a client
 
-Before adding a Google Sheet widget you need to register credentials:
+1. Open the client (**Clients** → the client) and make sure it has an **email address**. It must be a Google
+   account: that address gets edit access to the spreadsheet.
+2. Click **Request SA to setup GSheet**. Your Superadmin is notified.
+3. The Superadmin creates the spreadsheet. The client's email address receives a message with a link to it.
+4. **Switch on live updates once:** open the spreadsheet, wait for the **PlayVisual** menu to appear in the menu
+   bar, and click **PlayVisual → Enable Live Updates**. Google asks for permission the first time; allow it.
+5. Optional check: **PlayVisual → Test Live Updates** shows whether PlayVisual received the update.
 
-1. Ask your Superadmin to set up a Google Cloud service account and share the Google Sheet with it (see SA docs)
-2. Go to **Settings → Google Sheets** (or from the playlist editor, open a Google Sheet widget and click **Manage credentials**)
-3. Click **+ Add Credential**
-4. Enter the **Spreadsheet ID** (from the Google Sheets URL) and a friendly name
-5. Click **Validate** — PlayVisual checks it can access the sheet
-6. Click **Save**
-
----
-
-## Configuring the Google Sheet widget
-
-1. Add a **Google Sheet** widget to your template
-2. In Form View, select the credential from the **Spreadsheet** dropdown
-3. Set the **Sheet name** (tab within the spreadsheet)
-4. Set the **Widget type** — how the data is displayed:
-
-| Type | Rendered as |
-|------|-------------|
-| Table | Rows and columns |
-| Bar chart | Animated bar chart |
-| Gauge | Dial / gauge |
-| Counter | Count-up number |
-| Ticker | Scrolling text band |
-
-5. Configure display options (column to use, header row, refresh interval)
+Superadmins provision from the client page (**Auto-Provision GSheet**) or from the dashboard list **Clients Pending
+GSheet Setup**.
 
 ---
 
-## Data refresh
+## Using a sheet in a widget
 
-The widget refreshes data on the interval set in its configuration. The default is every **60 seconds**. The player receives new data via Socket.IO without a page reload.
+1. In the playlist editor, select the widget and open its settings (Form View).
+2. Switch **Google Sheet** to **Enabled**.
+3. Choose a tab in **Select Sheet**. Tabs made for this widget type are listed first (**For this widget**).
+4. PlayVisual checks the tab's first row against the columns the widget expects:
+    - a green tick: the columns match;
+    - a warning: some optional columns are missing;
+    - a red cross: a required column is missing, so the widget can't show the data correctly.
+5. Save the playlist.
+
+**Don't have a suitable tab yet?** Click **Create Sample Sheet**: PlayVisual adds a new tab to the client's
+spreadsheet with the right column headings and example rows for this widget, and selects it. Replace the examples
+with your own content. **Open sheet** takes you straight to the tab in Google Sheets.
+
+Tabs added to the spreadsheet in Google Sheets appear in PlayVisual after the Superadmin clicks **Sync New Tabs** on
+the client page.
+
+---
+
+## Managing sheets
+
+The **gSheets** tab in the playlist editor (and the **Google Sheets** page) lists each client's spreadsheets and tabs:
+
+- **Usage:** how many widgets use each tab, and which playlists they are in. Unused tabs are marked **Unused**.
+- **Remove** an unused tab from PlayVisual's list (the tab itself stays in Google Sheets).
+- **Share with people:** give an admin or moderator of the client edit access to the spreadsheet. Their email
+  address must be verified first.
+
+---
+
+## How quickly changes appear
+
+| Change | Reaches the screens |
+|---|---|
+| You edit a cell, with live updates switched on | within a few seconds |
+| Live updates not switched on for that spreadsheet | within about 15 minutes |
+| A value that changes **by itself** through a formula (for example `GOOGLEFINANCE` prices, `IMPORTRANGE`, `IMPORTDATA`) | within about 15 minutes: Google only reports edits made by a person |
+
+Screens keep playing while this happens; the new content appears without a page reload. Some widgets (for example the
+double marquee) show new content the next time their slide comes round.
 
 ---
 
 ## Troubleshooting
 
-| Problem | Likely cause |
-|---------|-------------|
-| Widget shows "No data" | Credential not validated, or wrong sheet name |
-| Data is stale | Increase refresh interval; check API quota |
-| Permission error | Service account has not been given view access to the sheet |
+| Problem | What to check |
+|---|---|
+| The widget is empty | A tab is selected in **Select Sheet**; the tab's first row has the column names the widget expects (see the check in step 4); the tab isn't empty |
+| Edits take minutes to appear | Live updates are switched on: **PlayVisual → Test Live Updates** in the spreadsheet. If the **PlayVisual** menu is missing, reload the spreadsheet |
+| Prices or other formula values are slow to change | Expected: formulas don't count as edits (see the table above) |
+| A new tab isn't in **Select Sheet** | Ask your Superadmin to click **Sync New Tabs** on the client page |
+| The client can't open the spreadsheet | The client's email address must be a Google account; ask your Superadmin to check the address on the client page |
