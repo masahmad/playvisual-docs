@@ -40,5 +40,5 @@ For cross-client operations, ask a Superadmin.
 - [Managing Devices](devices.md)
 - [Playlists & Templates](playlists.md)
 - [Widget Configuration](widgets.md)
-- [Google Sheets Integration](gsheet.md)
+- [Google Sheets](gsheet.md)
 - [Settings](settings.md)
