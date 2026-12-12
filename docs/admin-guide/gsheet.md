@@ -74,8 +74,7 @@ The **gSheets** tab in the playlist editor (and the **Google Sheets** page) list
 | Live updates not switched on for that spreadsheet | within about 15 minutes |
 | A value that changes **by itself** through a formula (for example `GOOGLEFINANCE` prices, `IMPORTRANGE`, `IMPORTDATA`, `NOW()`) | within about 2–4 minutes: PlayVisual spots these tabs itself and re-reads them every 2 minutes (marked **↻ every 2 min** in the gSheets tab) |
 
-Screens keep playing while this happens; the new content appears without a page reload. Some widgets (for example the
-double marquee) show new content the next time their slide comes round.
+Screens keep playing while this happens; the new content appears without a page reload.
 
 ---
 
