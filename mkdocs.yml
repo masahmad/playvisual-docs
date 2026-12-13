@@ -103,3 +103,11 @@ nav:
   - Reference:
     - Widget Catalogue: reference/widget-catalogue.md
     - Glossary: reference/glossary.md
+
+# Link checking (2026-12-13): with --strict, a broken link or a missing anchor fails the build
+validation:
+  links:
+    not_found: warn
+    anchors: warn
+    absolute_links: info
+    unrecognized_links: warn
