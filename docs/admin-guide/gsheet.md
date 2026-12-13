@@ -83,6 +83,7 @@ Screens keep playing while this happens; the new content appears without a page 
 | Problem | What to check |
 |---|---|
 | The widget is empty | A tab is selected in **Select Sheet**; the tab's first row has the column names the widget expects (see the check in step 4); the tab isn't empty |
+| Google is briefly unreachable | Screens keep showing the last data they had (for up to a day) and pick up the sheet again as soon as Google answers. If a spreadsheet is **unshared** or a tab **deleted**, its widgets do go empty — that's deliberate |
 | Edits take minutes to appear | The spreadsheet's **Live updates** status in the gSheets tab; then **PlayVisual → Test Live Updates** in the spreadsheet. If the **PlayVisual** menu is missing, reload the spreadsheet |
 | Prices or other formula values are slow to change | Up to a few minutes is expected (see the table above). A tab marked **↻ every 2 min** is being refreshed; a new tab is checked within a day |
 | A new tab isn't in **Select Sheet** | Ask your Superadmin to click **Sync New Tabs** on the client page |
