@@ -40,6 +40,26 @@ The **Devices** list shows all approved devices:
 
 ---
 
+## Screens that are off on purpose: Monitoring
+
+Some screens are meant to be offline: a spare, a test screen, or a shop closed for refurbishment. Tell PlayVisual,
+so they aren't reported as having stopped:
+
+1. Click the screen in the list
+2. In the **Monitoring** box, choose:
+    - **Monitored** (the normal setting): PlayVisual expects it to be online
+    - **Paused until a date**: for example while a site is closed. It goes back to Monitored by itself after that day
+    - **Not monitored**: spares and test screens
+3. Give a short reason (required for Paused and Not monitored) and click **Save**
+
+The list shows **Not monitored** or **Paused until …** next to the screen's name. This changes nothing on the screen
+itself: it keeps showing its playlist whenever it is on. Admins can change it; moderators can't.
+
+!!! note
+    The **Active** tick box that used to be on this page did nothing and has been removed.
+
+---
+
 ## Reassigning a playlist
 
 1. Find the device in the list
