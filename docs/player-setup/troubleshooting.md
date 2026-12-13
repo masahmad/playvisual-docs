@@ -32,6 +32,10 @@ Check these in order:
 
 If the device is offline, the next update is delivered when it reconnects or on the next poll (every 4 minutes).
 
+**After a PlayVisual update**, screens switch to the new version by themselves within a few minutes — they wait for
+the current slide to finish, so nothing is cut off mid-slide. A screen without an internet connection updates once it
+is back online. To update a screen straight away, use **Force refresh**.
+
 ---
 
 ## Player shows incorrect or stale content
