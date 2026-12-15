@@ -40,6 +40,29 @@ The **Devices** list shows all approved devices:
 
 ---
 
+## What plays each screen
+
+A small letter beside each screen's icon in the list shows what plays it (hover over it for details):
+
+| Letter | Meaning |
+|--------|---------|
+| **K** | A **kiosk** (physical player). Hover to see its hardware |
+| **B** | A **browser link** — played in a browser, no kiosk |
+| **S** | A browser signed in with a username and password (the older way) |
+| **R** | Its kiosk was **revoked** — link it again, or use a browser link |
+| **?** | **Not set up** yet — nothing plays it |
+
+In the **Provisioning** column, a green **✓** means the screen's kiosk is approved.
+
+---
+
+## Playing a screen in a browser
+
+A screen doesn't need a kiosk: click the screen, and in the **Browser link** box click **Create link**. Open the link
+in any browser and it plays the screen. See [Playing a Screen in a Browser](../player-setup/browser-link.md).
+
+---
+
 ## Screens that are off on purpose: Monitoring
 
 Some screens are meant to be offline: a spare, a test screen, or a shop closed for refurbishment. Tell PlayVisual,
