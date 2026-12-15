@@ -98,6 +98,7 @@ nav:
     - Overview: player-setup/index.md
     - Registering a Device: player-setup/registering.md
     - Kiosk Setup (Pi / Ubuntu): player-setup/kiosk.md
+    - Playing a Screen in a Browser: player-setup/browser-link.md
     - Troubleshooting: player-setup/troubleshooting.md
 
   - Reference:

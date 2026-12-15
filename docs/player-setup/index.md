@@ -5,6 +5,7 @@ The PlayVisual **Player** is the app that runs on display devices and shows your
 - **Raspberry Pi** (recommended for permanent installations)
 - **Ubuntu PC / Intel NUC** (for larger or higher-resolution displays)
 - Any device that can run a Chromium-based browser
+- **Any browser, without a kiosk** — open the screen's [browser link](browser-link.md)
 
 ---
 
@@ -27,6 +28,7 @@ When an Admin updates a widget in a playlist, the player receives the change ins
 
 - [Registering a Device](registering.md) — first-time setup, approving in the dashboard
 - [Kiosk Setup (Pi / Ubuntu)](kiosk.md) — installing the Kiosk shell for unattended operation
+- [Playing a Screen in a Browser](browser-link.md) — no kiosk or player device: open a link
 - [Troubleshooting](troubleshooting.md) — common issues and fixes
 
 ---

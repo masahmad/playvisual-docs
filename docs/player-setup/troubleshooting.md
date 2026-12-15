@@ -12,6 +12,15 @@ The device is not yet approved in the dashboard.
 
 ---
 
+## A browser shows "This screen link no longer works"
+
+The screen's [browser link](browser-link.md) was revoked, or a new link was created for it (the old one stops at once).
+
+1. Ask an admin for the screen's current link — or, as an admin, open the screen and click **Create a new link**
+2. Open the new link in the browser
+
+---
+
 ## Device shows "Device not found" or blank screen
 
 The device was deleted from the dashboard, or the device code has expired.
