@@ -1,0 +1,130 @@
+# The Screen Dashboard
+
+Every screen has its own dashboard: whether it's online, what it's playing, how its hardware is doing, and buttons to
+fix common problems remotely.
+
+**To open it:** in **Devices**, click the screen's **Dashboard** button, or click the screen's **health card** on your
+home page. **Back** returns you to where you came from (**Back to Home** or **Back to Screens**). The **‹ ›** arrows at
+the top right step through your other online screens, client by client.
+
+!!! note
+    Some sections need a recent **kiosk** version. On an older kiosk, or a screen played in a browser, they are
+    hidden or say what they need.
+
+---
+
+## The top of the page
+
+- **State**: **Online**, **Stale** (it's late checking in) or **Offline**, with when it was last heard from.
+- **Pills**: short warnings and facts at a glance. For example:
+    - **Monitored**, **Paused until …** or **Not monitored** (see [Managing Devices](devices.md#screens-that-are-off-on-purpose-monitoring));
+    - **Blanked** if the screen has been switched to black or the logo;
+    - **No display connected**, if nothing is plugged into the kiosk;
+    - **TV in standby** or **TV on another input**, if the TV is off or showing something else.
+- **24-hour availability**: one bar per hour, coloured by how often the screen checked in, with the times underneath.
+  The current hour is split into quarters.
+
+---
+
+## Live metrics
+
+Six tiles, updated live while the page is open: **Temperature**, **CPU**, **Memory**, **FPS** (how smoothly it's
+drawing), **Latency** (how quickly it reaches PlayVisual) and **Wi-Fi signal**. Each has a small graph of the last
+hour. Click **ⓘ** for what the numbers mean and why a new graph can take a minute to fill.
+
+If the screen is on an **Ethernet** cable, the Wi-Fi tile says **standby**. Wi-Fi may still be connected, but only as a
+backup.
+
+---
+
+## System Health
+
+- **Hardware**: the kiosk's model, operating system, processor, memory and disk.
+- **GPU & CPU**: graphics and processor details. A Raspberry Pi's **Throttled** code is explained in words, e.g.
+  "under-voltage". That usually means the power supply is too weak.
+- **Chromium**: the browser that plays your content.
+- **Display**: each screen plugged into the kiosk, by name (e.g. "LG TV"), its resolution, and its **orientation**.
+  It also shows the TV's own status, if the TV supports HDMI-CEC:
+
+    | Shows | Means |
+    |-------|-------|
+    | **TV on · showing PlayVisual (HDMI 2)** | All good: the TV is on and showing your content |
+    | **TV on · HDMI 1** | The TV is on, but showing a different input: someone changed it |
+    | **TV in standby** | The TV is switched off (standby) |
+    | **no CEC (monitor)** | A computer monitor; these don't report their status |
+    | **TV doesn't answer CEC** | Turn on HDMI-CEC in the TV's settings (see [Kiosk Setup](../player-setup/kiosk.md#tv-status-hdmi-cec)) |
+
+    A display's **history** (plugged in, unplugged, swapped) is kept for 90 days.
+
+Click **ⓘ** on **GPU & CPU** or **Display** for an explanation of every value.
+
+---
+
+## Network
+
+Shows how the screen is connected: **Wi-Fi** (network name, signal, signal history) or **Ethernet**. If both are
+connected, the screen uses the cable, and the card says **Ethernet · Wi-Fi standby**.
+
+---
+
+## Player
+
+The **Playlist** card shows what's playing, with **Change playlist**. The other Player cards are folded to a one-line
+summary; click one to see the details. **Browser & Screen** shows the browser and the screen size the player reports.
+
+---
+
+## Remote Controls
+
+Buttons that act on the screen straight away, without anyone being on site:
+
+- **Playback**: previous / next template, and the slide timer.
+- **Player**: **Sync** (ask for a fresh status), **Poll now** (fetch the playlist now), **Screenshot**, **Reload** (reload the player page).
+- **Diagnostics**: **Debug** shows a technical panel on the screen itself; **Emit** sends an update to this page on
+  every template change.
+- **Reset & sign out**: clear the player's stored data, clear its automatic sign-in, or sign it out. Each one asks first.
+- **Kiosk** (kiosks only; **admins and superadmins**):
+
+| Button | What it does | The screen |
+|--------|--------------|------------|
+| **Rotate…** | Landscape, Portrait (left or right) or upside down. Also from **Change…** next to Orientation | blank for about 20 s |
+| **Restart kiosk** | Restarts the kiosk's browser | blank for about 20 s |
+| **Reboot** | Restarts the whole device | dark for about a minute, then back by itself |
+| **Forget Wi-Fi…** | Removes the saved Wi-Fi networks. **Only while the screen is on Ethernet**, so it can't take a screen offline | keeps playing on the cable |
+
+Each button asks before it acts, and the kiosk's answer appears as a notification (e.g. "Restart: Kiosk service
+restarting"). On a kiosk running in **Docker** (some Ubuntu PCs), only **Restart kiosk** is available.
+
+!!! warning "Forget Wi-Fi"
+    After forgetting Wi-Fi, the screen only has its cable. If the cable is unplugged later, the kiosk opens its **Wi-Fi
+    setup hotspot** the next time it starts, so that someone on site can connect it again.
+
+---
+
+## Notifications and Screen events
+
+**Notifications** lists the messages the screen has sent while the page is open. Filter them with **All**,
+**Template changes** or **Errors**.
+
+**Screen events** is the screen's history, kept for **90 days**, newest first:
+
+| Icon | Event |
+|------|-------|
+| ⚙ | A kiosk action: who asked, and the answer (**✓ done**, **✕ refused**, **waiting…**, or **no answer**) |
+| 📺 | The TV went to standby, was switched on, changed input, or came back to PlayVisual |
+| 🖥 | A display was plugged in, unplugged or swapped |
+| ⏻ | The screen was offline, e.g. "Offline 34 min (09:40–10:14)" |
+| ⚠ / ✓ | A kiosk problem started or was fixed (e.g. the kiosk service stopped answering, throttling) |
+| ⬆ | The kiosk was updated (e.g. 1.1.9 → 1.1.10) |
+| ⬛ | The screen was blanked or restored, by whom and why |
+| ▶ | A different playlist was assigned, and by whom |
+
+Screen events update by themselves while the page is open. Moderators can see them, but can't use the kiosk buttons.
+
+---
+
+## Further reading
+
+- [Managing Devices](devices.md)
+- [Kiosk Setup](../player-setup/kiosk.md)
+- [Troubleshooting](../player-setup/troubleshooting.md)

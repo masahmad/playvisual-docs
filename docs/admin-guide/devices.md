@@ -40,6 +40,22 @@ The **Devices** list shows all approved devices:
 
 ---
 
+## A screen's dashboard
+
+Click a screen's **Dashboard** button to see everything about it: online state, live metrics, hardware and display
+(including whether the TV is on), network, what's playing, remote controls (restart, reboot, rotate, …) and its
+history of events. See [The Screen Dashboard](screen-dashboard.md).
+
+---
+
+## Health cards on your home page
+
+Keep an eye on your most important screens from the home page: click the **health card** icon next to a screen in the
+list (**Show a health card on my home page**). Click it again to remove it. You can pin up to **6** screens
+(superadmins 12). See [Dashboard Overview](../getting-started/dashboard.md#health-cards).
+
+---
+
 ## What plays each screen
 
 A small letter beside each screen's icon in the list shows what plays it (hover over it for details):
@@ -90,13 +106,20 @@ itself: it keeps showing its playlist whenever it is on. Admins can change it; m
 3. Change the **Playlist** field
 4. Click **Save**
 
-The player receives the new playlist via Socket.IO and switches within seconds.
+Or use **Change playlist** on the screen's dashboard. The screen switches within seconds, and the change appears in
+its **Screen events** with your name.
 
 ---
 
-## Refreshing a device
+## Refreshing, restarting or rebooting a screen
 
-To force a player to reload without physically touching it, click the **Refresh** icon next to a device. This sends a reload command via Socket.IO.
+Open the screen's dashboard → **Remote Controls**:
+
+- **Player → Reload** reloads the player page (the quickest fix for most display problems)
+- **Kiosk → Restart kiosk** restarts the kiosk's browser (about 20 s blank)
+- **Kiosk → Reboot** restarts the whole device (about a minute)
+
+The **Kiosk** buttons are for admins and superadmins. See [The Screen Dashboard](screen-dashboard.md#remote-controls).
 
 ---
 
@@ -108,6 +131,7 @@ Click the delete icon. The player continues running but will no longer receive u
 
 ## Further reading
 
+- [The Screen Dashboard](screen-dashboard.md)
 - [Kiosk Setup (Pi / Ubuntu)](../player-setup/kiosk.md)
 - [Registering a Device](../player-setup/registering.md)
 - [Troubleshooting](../player-setup/troubleshooting.md)
