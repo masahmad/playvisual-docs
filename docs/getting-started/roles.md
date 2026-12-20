@@ -41,7 +41,7 @@ Admins have full control within their assigned client(s).
 - Copy media to other clients they manage
 - Use AI Studio to generate images and videos
 - Register and manage devices
-- Use the kiosk buttons on a screen's dashboard (**Restart kiosk**, **Reboot**, **Rotate**, **Forget Wi-Fi**). Every
+- Use the kiosk buttons on a screen's dashboard (**Restart kiosk**, **Reboot**, **Rotate**, **Forget Wi-Fi**, **Update kiosk**). Every
   use is recorded in the screen's **Screen events** with their name
 - Configure Google Sheets widget integration
 - View storage usage for their client
@@ -68,7 +68,7 @@ Moderators are content editors with a scoped view.
 
 - Create or delete users
 - Register or delete devices
-- Use the kiosk buttons (Restart kiosk, Reboot, Rotate, Forget Wi-Fi). They can still see a screen's dashboard and
+- Use the kiosk buttons (Restart kiosk, Reboot, Rotate, Forget Wi-Fi, Update kiosk). They can still see a screen's dashboard and
   its Screen events
 - Access the Media Library's copy/move tools
 - Use AI Studio

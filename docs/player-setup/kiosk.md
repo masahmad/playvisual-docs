@@ -78,6 +78,7 @@ From the screen's dashboard → **Remote Controls → Kiosk** (admins and supera
 - **Rotate…**: Landscape, Portrait (left or right), or upside down
 - **Restart kiosk** and **Reboot**
 - **Forget Wi-Fi…**
+- **Update kiosk…**: installs the newest kiosk software when **Update available** is shown (kiosk 1.2.0 and later)
 
 See [The Screen Dashboard](../admin-guide/screen-dashboard.md#remote-controls). On a Docker kiosk only **Restart kiosk**
 is available; rotation is set on the PC.

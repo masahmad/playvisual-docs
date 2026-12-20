@@ -91,9 +91,18 @@ Buttons that act on the screen straight away, without anyone being on site:
 | **Restart kiosk** | Restarts the kiosk's browser | blank for about 20 s |
 | **Reboot** | Restarts the whole device | dark for about a minute, then back by itself |
 | **Forget Wi-Fi…** | Removes the saved Wi-Fi networks. **Only while the screen is on Ethernet**, so it can't take a screen offline | keeps playing on the cable |
+| **Update kiosk…** | Installs the newest kiosk software over the internet. Available when the dashboard shows **Update available** next to the kiosk version | keeps playing |
 
 Each button asks before it acts, and the kiosk's answer appears as a notification (e.g. "Restart: Kiosk service
 restarting"). On a kiosk running in **Docker** (some Ubuntu PCs), only **Restart kiosk** is available.
+
+!!! info "Updating a kiosk"
+    When a new kiosk version is released, **System Health** shows **Update available** next to the kiosk version.
+    **Update kiosk…** shows what is new and asks before it starts. Progress appears under the Kiosk buttons
+    (for example *Downloading…*, then *Updated 1.2.0 → 1.2.1*), and the result is added to **Screen events**. The
+    screen keeps playing while the kiosk updates. If the new version doesn't start properly, the kiosk goes back to
+    the previous one by itself within about 2 minutes, and Screen events shows *update failed — rolled back*.
+    Kiosks installed before version 1.2.0 need one update by your installer before this button works.
 
 !!! warning "Forget Wi-Fi"
     After forgetting Wi-Fi, the screen only has its cable. If the cable is unplugged later, the kiosk opens its **Wi-Fi
