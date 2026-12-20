@@ -105,6 +105,10 @@ available — and an update there updates **every screen on that PC** (each one 
     the previous one by itself within about 2 minutes, and Screen events shows *update failed — rolled back*.
     Kiosks installed before version 1.2.0 need one update by your installer before this button works.
 
+    If **Update kiosk…** ends with *No answer from the kiosk*, the screen is still showing an older page of the
+    player: use **Player → Reload** on its dashboard, then try again. (This happens once, on screens that kept
+    running through a PlayVisual update.)
+
 !!! warning "Forget Wi-Fi"
     After forgetting Wi-Fi, the screen only has its cable. If the cable is unplugged later, the kiosk opens its **Wi-Fi
     setup hotspot** the next time it starts, so that someone on site can connect it again.
