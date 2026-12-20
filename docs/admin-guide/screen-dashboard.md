@@ -94,7 +94,8 @@ Buttons that act on the screen straight away, without anyone being on site:
 | **Update kiosk…** | Installs the newest kiosk software over the internet. Available when the dashboard shows **Update available** next to the kiosk version | keeps playing |
 
 Each button asks before it acts, and the kiosk's answer appears as a notification (e.g. "Restart: Kiosk service
-restarting"). On a kiosk running in **Docker** (some Ubuntu PCs), only **Restart kiosk** is available.
+restarting"). On a kiosk running in **Docker** (some Ubuntu PCs), only **Restart kiosk** and **Update kiosk…** are
+available — and an update there updates **every screen on that PC** (each one restarts once, about 10–20 seconds).
 
 !!! info "Updating a kiosk"
     When a new kiosk version is released, **System Health** shows **Update available** next to the kiosk version.
