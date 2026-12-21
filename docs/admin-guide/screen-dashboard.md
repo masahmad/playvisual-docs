@@ -39,9 +39,9 @@ backup.
 
 ## System Health
 
-- **Hardware**: the kiosk's model, operating system, processor, memory and disk. For a screen on a PC that runs
-  several screens, **PC** shows the PC and its other screens (a green dot = online); click one to open its dashboard.
-  Updating the kiosk on such a PC updates all of its screens.
+- **Hardware**: the kiosk's model, operating system, processor, memory and disk. For a screen on a kiosk PC that runs
+  several screens, **Kiosk PC** shows that PC and its other screens (a green dot = online); click one to open its dashboard.
+  Updating the kiosk on such a kiosk PC updates all of its screens.
 - **GPU & CPU**: graphics and processor details. A Raspberry Pi's **Throttled** code is explained in words, e.g.
   "under-voltage". That usually means the power supply is too weak.
 - **Kiosk software**: the kiosk's version (with **Update available** when a newer one is released), the **API** server
@@ -99,8 +99,20 @@ Buttons that act on the screen straight away, without anyone being on site:
 | **Update kiosk…** | Installs the newest kiosk software over the internet. Available when the dashboard shows **Update available** next to the kiosk version | keeps playing |
 
 Each button asks before it acts, and the kiosk's answer appears as a notification (e.g. "Restart: Kiosk service
-restarting"). On a kiosk running in **Docker** (some Ubuntu PCs), only **Restart kiosk** and **Update kiosk…** are
-available — and an update there updates **every screen on that PC** (each one restarts once, about 10–20 seconds).
+restarting").
+
+**Screens on a kiosk PC that runs several screens (Docker, some Ubuntu PCs)** — once the kiosk PC has kiosk 1.3.0:
+
+| Button | What it does |
+|--------|--------------|
+| **Add screen…** | Starts another screen on a TV or monitor that is connected to the kiosk PC but not used yet. The new screen shows a claim code — link it in **Devices** |
+| **Disable this screen…** | Switches this screen off. It keeps its pairing and playlist, so **Add screen** on the same connection brings it back. The kiosk PC's only screen can't be disabled |
+| **Rotate…** | Rotates this screen (it restarts, about 20 s) |
+| **Restart kiosk PC** | Restarts the whole kiosk PC — **every screen on it** goes dark for about a minute |
+| **Update kiosk…** | Updates the kiosk PC — every screen on it restarts once |
+
+The result appears under the buttons (for example *screen2 added on HDMI-1*). Before 1.3.0 only **Restart kiosk** and
+**Update kiosk…** are available on these screens.
 
 !!! info "Updating a kiosk"
     When a new kiosk version is released, **System Health** shows **Update available** next to the kiosk version.

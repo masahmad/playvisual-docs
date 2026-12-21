@@ -80,9 +80,9 @@ From the screen's dashboard → **Remote Controls → Kiosk** (admins and supera
 - **Forget Wi-Fi…**
 - **Update kiosk…**: installs the newest kiosk software when **Update available** is shown (kiosk 1.2.0 and later)
 
-See [The Screen Dashboard](../admin-guide/screen-dashboard.md#remote-controls). On a Docker kiosk only **Restart kiosk**
-and **Update kiosk…** are available (an update rebuilds the PC's kiosk, so every screen on that PC restarts once);
-rotation is set on the PC.
+See [The Screen Dashboard](../admin-guide/screen-dashboard.md#remote-controls). On a Docker kiosk PC (kiosk 1.3.0 and later) you
+can also **add a screen** on a newly connected TV, **disable** a screen, **rotate** it and **restart the kiosk PC**; an
+update rebuilds the kiosk PC, so every screen on it restarts once.
 
 ---
 
