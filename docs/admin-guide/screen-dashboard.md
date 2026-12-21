@@ -39,7 +39,9 @@ backup.
 
 ## System Health
 
-- **Hardware**: the kiosk's model, operating system, processor, memory and disk.
+- **Hardware**: the kiosk's model, operating system, processor, memory and disk. For a screen on a PC that runs
+  several screens, **PC** shows the PC and its other screens (a green dot = online); click one to open its dashboard.
+  Updating the kiosk on such a PC updates all of its screens.
 - **GPU & CPU**: graphics and processor details. A Raspberry Pi's **Throttled** code is explained in words, e.g.
   "under-voltage". That usually means the power supply is too weak.
 - **Kiosk software**: the kiosk's version (with **Update available** when a newer one is released), the **API** server
