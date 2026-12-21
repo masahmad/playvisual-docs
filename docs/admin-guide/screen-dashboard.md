@@ -106,7 +106,7 @@ restarting").
 | Button | What it does |
 |--------|--------------|
 | **Add screen…** | Starts another screen on a TV or monitor that is connected to the kiosk PC but not used yet. The new screen shows a claim code — link it in **Devices** |
-| **Disable this screen…** | Switches this screen off. It keeps its pairing and playlist, so **Add screen** on the same connection brings it back. The kiosk PC's only screen can't be disabled |
+| **Disable this screen…** | Switches this screen off (its TV or monitor goes to standby). It keeps its pairing and playlist, so **Add screen** on the same connection brings it back — a disabled screen's dashboard links to another screen of the kiosk PC to do that from. The kiosk PC's only screen can't be disabled |
 | **Rotate…** | Rotates this screen (it restarts, about 20 s) |
 | **Restart kiosk PC** | Restarts the whole kiosk PC — **every screen on it** goes dark for about a minute |
 | **Update kiosk…** | Updates the kiosk PC — every screen on it restarts once |
