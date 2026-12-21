@@ -42,7 +42,10 @@ backup.
 - **Hardware**: the kiosk's model, operating system, processor, memory and disk.
 - **GPU & CPU**: graphics and processor details. A Raspberry Pi's **Throttled** code is explained in words, e.g.
   "under-voltage". That usually means the power supply is too weak.
-- **Chromium**: the browser that plays your content.
+- **Kiosk software**: the kiosk's version (with **Update available** when a newer one is released), the **API** server
+  it is connected to, and the browser that plays your content (Chromium, or Chrome on Docker PCs). If the kiosk and
+  its player are connected to different servers, the API is shown in red with a warning: kiosk updates and linking
+  a screen won't work until your installer fixes the kiosk's settings.
 - **Display**: each screen plugged into the kiosk, by name (e.g. "LG TV"), its resolution, and its **orientation**.
   It also shows the TV's own status, if the TV supports HDMI-CEC:
 
