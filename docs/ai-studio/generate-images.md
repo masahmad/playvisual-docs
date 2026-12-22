@@ -46,7 +46,7 @@ Three icon buttons select the quality level:
 
 Five ratio buttons: **16:9** · **9:16** · **1:1** · **4:3** · **21:9**
 
-A small visual preview box shows the selected shape. For display screens, 16:9 is the most common choice.
+A small visual preview box shows the selected shape. For screens, 16:9 is the most common choice.
 
 ---
 

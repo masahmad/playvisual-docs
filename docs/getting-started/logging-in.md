@@ -21,7 +21,7 @@ Click **Sign In**.
 You are redirected to the **Home** dashboard. What you see depends on your role:
 
 - **Superadmin** — full navigation including Clients, SA Dashboard and all admin tools
-- **Admin** — navigation showing Devices, Users, Playlists, Media Studio and Settings
+- **Admin** — navigation showing Screens, Users, Playlists, Media Studio and Settings
 - **Moderator** — navigation showing Playlists and limited media access
 
 ---

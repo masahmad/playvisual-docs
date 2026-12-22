@@ -1,6 +1,6 @@
 # Moderator Guide
 
-Moderators can edit existing playlist content without having full admin access to users, devices or client settings.
+Moderators can edit existing playlist content without having full admin access to users, screens or client settings.
 
 ---
 
@@ -14,7 +14,7 @@ Moderators can edit existing playlist content without having full admin access t
 | Upload new media | Limited (depends on client config) |
 | Add or delete playlists | No |
 | Manage users | No |
-| Manage devices | No |
+| Manage screens | No |
 | Access AI Studio | Depends on client config |
 | Access Settings | No |
 
@@ -37,7 +37,7 @@ Moderators see a reduced navigation bar:
 3. Choose a template (slide)
 4. Click the widget you want to edit
 5. Make changes in Form View
-6. Changes save automatically and reach all connected devices in real time
+6. Changes save automatically and reach all connected screens in real time
 
 ---
 
@@ -48,7 +48,7 @@ Moderators cannot:
 - Create or delete playlists (only admins can)
 - Add or remove templates from a playlist
 - Add or remove widgets from a template
-- Approve new devices
+- Approve new screens
 
 If you need to do any of these, contact your Admin.
 

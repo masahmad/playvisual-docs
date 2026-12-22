@@ -1,10 +1,10 @@
 # Playing a Screen in a Browser
 
-You don't need a kiosk or a dedicated player device to run a screen. Any computer, smart TV browser or tablet that can
+You don't need a media player to run a screen. Any computer, smart TV browser or tablet that can
 open a web page can play a screen's playlist from a **browser link** — no username or password to type.
 
 Use it when a client doesn't want to invest in a physical player, for a temporary display, or to try PlayVisual out.
-For permanent, unattended screens a [kiosk](kiosk.md) is still the most reliable choice: it starts by itself after a
+For permanent, unattended screens a [media player](kiosk.md) is still the most reliable choice: it starts by itself after a
 power cut and can't be closed by accident.
 
 ---
@@ -27,7 +27,7 @@ screen's playlist straight away. Make the browser full screen (usually **F11**).
 ## What the browser remembers
 
 The browser keeps the link, so it carries on playing after a reload or a restart of the browser — you don't need the
-link again on that browser. Playlist changes, live sheet data and the kill switch reach it just like a kiosk.
+link again on that browser. Playlist changes, live sheet data and the kill switch reach it just like a media player.
 
 ---
 
@@ -45,13 +45,13 @@ works — ask your administrator for a new one."* Links don't expire otherwise.
 
 ## One player per screen
 
-A screen is played either by a kiosk **or** from a browser link — not both. That keeps its online status, monitoring,
+A screen is played either by a media player **or** from a browser link — not both. That keeps its online status, monitoring,
 remote commands and reports about one player.
 
-- A screen that a kiosk plays can't have a browser link. To show the same playlist in a browser too, **add another
+- A screen that a media player plays can't have a browser link. To show the same playlist in a browser too, **add another
   screen** (for example "Reception (browser)") with the same playlist, and create its link there. A playlist can play
   on any number of screens.
-- If you later link a kiosk to a screen that has a browser link, the link is revoked and you're told.
+- If you later link a media player to a screen that has a browser link, the link is revoked and you're told.
 
 The screens list shows what plays each screen — see [the Player letter](../admin-guide/devices.md#what-plays-each-screen).
 

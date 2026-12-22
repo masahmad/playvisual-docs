@@ -10,7 +10,7 @@
 A **client** is an isolated organisation within PlayVisual. Each client has its own:
 
 - Users (with roles scoped to that client)
-- Devices
+- Screens
 - Playlists and templates
 - Media library
 - AI credit allocation
@@ -46,7 +46,7 @@ Click the edit icon next to a client to update its display name or settings.
 
 ## Deleting a client
 
-Click the delete icon. This is permanent and removes all associated devices, playlists, users and media.
+Click the delete icon. This is permanent and removes all associated screens, playlists, users and media.
 
 !!! danger
     Deleting a client cannot be undone. All of that client's data is permanently removed.

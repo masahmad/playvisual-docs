@@ -24,7 +24,7 @@ Superadmins have unrestricted access to the entire platform.
 - Access the Global Media Library (upload, delete, manage shared assets)
 - View platform-wide storage and AI usage statistics
 - Manage AI credit allocations per client
-- See all devices across all clients
+- See all screens across all clients
 - Access the SA Dashboard (provider health, credit summaries)
 
 ---
@@ -40,8 +40,8 @@ Admins have full control within their assigned client(s).
 - Upload and manage media in their client's library
 - Copy media to other clients they manage
 - Use AI Studio to generate images and videos
-- Register and manage devices
-- Use the kiosk buttons on a screen's dashboard (**Restart kiosk**, **Reboot**, **Rotate**, **Forget Wi-Fi**, **Update kiosk**). Every
+- Register and manage screens
+- Use the media player buttons on a screen's dashboard (**Restart screen**, **Restart media player**, **Rotate screen**, **Forget Wi-Fi**, **Update software**). Every
   use is recorded in the screen's **Screen events** with their name
 - Configure Google Sheets widget integration
 - View storage usage for their client
@@ -67,8 +67,8 @@ Moderators are content editors with a scoped view.
 **Cannot:**
 
 - Create or delete users
-- Register or delete devices
-- Use the kiosk buttons (Restart kiosk, Reboot, Rotate, Forget Wi-Fi, Update kiosk). They can still see a screen's dashboard and
+- Register or delete screens
+- Use the media player buttons (Restart screen, Restart media player, Rotate screen, Forget Wi-Fi, Update software). They can still see a screen's dashboard and
   its Screen events
 - Access the Media Library's copy/move tools
 - Use AI Studio
@@ -78,7 +78,7 @@ Moderators are content editors with a scoped view.
 
 ## User
 
-The User role is for accounts that authenticate with the API but do not have admin app access. Typically used for player devices or API integrations.
+The User role is for accounts that authenticate with the API but do not have admin app access. Typically used for player screens or API integrations.
 
 ---
 

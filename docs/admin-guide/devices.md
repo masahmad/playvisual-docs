@@ -1,34 +1,35 @@
-# Managing Devices
+# Managing Screens
 
-Devices are the display screens that run the PlayVisual player and show your playlists.
+A **screen** is what plays one of your playlists on a display (a TV, monitor or LED panel). Most screens run on a
+**media player** (a Raspberry Pi or a small PC); a screen can also play in a browser.
 
 ---
 
-## How devices connect
+## How screens connect
 
-1. The PlayVisual **Player app** is installed on the display device (a Raspberry Pi, Ubuntu PC, or Kiosk)
-2. On first launch the player generates a unique **device code** and shows it on screen
-3. An Admin approves the device in the dashboard and assigns a playlist
+1. A **media player** (a Raspberry Pi or a small PC) is connected to the display
+2. On first launch the player generates a unique **claim code** and shows it on screen
+3. An Admin approves the screen in the dashboard and assigns a playlist
 4. The player receives the playlist and begins playing
 
 ---
 
-## Approving a pending device
+## Approving a pending screen
 
-1. Go to **Devices** in the top navbar
+1. Go to **Screens** (the TV icon) in the top navbar
 2. Click the **Pending** tab (or look for the pending count badge)
-3. Find the device — it shows the code displayed on screen, plus a timestamp
+3. Find the screen — it shows the code displayed on screen, plus a timestamp
 4. Click **Approve**
-5. Set the device **name**, **location** (optional) and **playlist**
+5. Set the screen **name**, **location** (optional) and **playlist**
 6. Click **Save**
 
-The device starts playing immediately.
+The screen starts playing immediately.
 
 ---
 
-## Viewing and managing active devices
+## Viewing and managing active screens
 
-The **Devices** list shows all approved devices:
+The **Screens** list shows all approved screens:
 
 | Column | Description |
 |--------|-------------|
@@ -58,23 +59,26 @@ list (**Show a health card on my home page**). Click it again to remove it. You 
 
 ## What plays each screen
 
-A small letter beside each screen's icon in the list shows what plays it (hover over it for details):
+A small picture beside each screen's name in the list shows what plays it (hover over it for details):
 
-| Letter | Meaning |
-|--------|---------|
-| **K** | A **kiosk** (physical player). Hover to see its hardware |
-| **B** | A **browser link** — played in a browser, no kiosk |
-| **S** | A browser signed in with a username and password (the older way) |
-| **R** | Its kiosk was **revoked** — link it again, or use a browser link |
-| **?** | **Not set up** yet — nothing plays it |
+| Picture | Meaning |
+|---------|---------|
+| A **raspberry** with **4** or **5** | Played by a **Raspberry Pi 4 / 5** media player. Hover to see its details |
+| A low, wide **dark box** | Played by a **mini PC** media player (it can run several screens) |
+| A blue **globe** | Played in a browser — from a **browser link**, or a browser signed in with a username and password (the older way) |
+| The hardware **greyed with a red line** | Its media player was **revoked** — link it again, or use a browser link |
+| A **dashed outline with ?** | **Not set up** yet — nothing plays it |
 
-In the **Provisioning** column, a green **✓** means the screen's kiosk is approved.
+The same picture, larger and with its name (e.g. *Raspberry Pi 5 · software 1.2.4*), is at the top of each
+[screen's dashboard](screen-dashboard.md).
+
+In the **Provisioning** column, a green **✓** means the screen's media player is approved.
 
 ---
 
 ## Playing a screen in a browser
 
-A screen doesn't need a kiosk: click the screen, and in the **Browser link** box click **Create link**. Open the link
+A screen doesn't need a media player: click the screen, and in the **Browser link** box click **Create link**. Open the link
 in any browser and it plays the screen. See [Playing a Screen in a Browser](../player-setup/browser-link.md).
 
 ---
@@ -101,7 +105,7 @@ itself: it keeps showing its playlist whenever it is on. Admins can change it; m
 
 ## Reassigning a playlist
 
-1. Find the device in the list
+1. Find the screen in the list
 2. Click the edit icon
 3. Change the **Playlist** field
 4. Click **Save**
@@ -116,22 +120,22 @@ its **Screen events** with your name.
 Open the screen's dashboard → **Remote Controls**:
 
 - **Player → Reload** reloads the player page (the quickest fix for most display problems)
-- **Kiosk → Restart kiosk** restarts the kiosk's browser (about 20 s blank)
-- **Kiosk → Reboot** restarts the whole device (about a minute)
+- **Media player → Restart screen** restarts this screen's player (about 20 s blank)
+- **Media player → Restart media player** restarts the whole media player — every screen on it (about a minute)
 
-The **Kiosk** buttons are for admins and superadmins. See [The Screen Dashboard](screen-dashboard.md#remote-controls).
+The **Media player** buttons are for admins and superadmins. See [The Screen Dashboard](screen-dashboard.md#remote-controls).
 
 ---
 
-## Deleting a device
+## Deleting a screen
 
-Click the delete icon. The player continues running but will no longer receive updates and will show a "device not found" error on the next check-in.
+Click the delete icon. The player continues running but will no longer receive updates and will show a "screen not found" error on the next check-in.
 
 ---
 
 ## Further reading
 
 - [The Screen Dashboard](screen-dashboard.md)
-- [Kiosk Setup (Pi / Ubuntu)](../player-setup/kiosk.md)
-- [Registering a Device](../player-setup/registering.md)
+- [Media player Setup (Pi / Ubuntu)](../player-setup/kiosk.md)
+- [Registering a Screen](../player-setup/registering.md)
 - [Troubleshooting](../player-setup/troubleshooting.md)

@@ -11,7 +11,7 @@ Admins manage a single client (organisation) within PlayVisual. Typical tasks in
 | Task | Where |
 |------|-------|
 | Add and manage users | Users menu |
-| Register and approve display devices | Devices menu |
+| Register and approve screens | Screens menu |
 | Create playlists and templates | Playlists menu |
 | Configure widget content | Playlist editor |
 | Upload and organise media | Media Studio |
@@ -37,7 +37,7 @@ For cross-client operations, ask a Superadmin.
 ## Quick links
 
 - [Managing Users](users.md)
-- [Managing Devices](devices.md)
+- [Managing Screens](devices.md)
 - [Playlists & Templates](playlists.md)
 - [Widget Configuration](widgets.md)
 - [Google Sheets](gsheet.md)

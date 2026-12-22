@@ -35,7 +35,7 @@ Manage the Google service account credentials used by the Google Sheet widget. S
 
 ## Player check-in interval
 
-Controls how often player devices poll the API for updates if the Socket.IO connection drops. Default is **240 seconds**.
+Controls how often player screens poll the API for updates if the Socket.IO connection drops. Default is **240 seconds**.
 
 !!! note
     When Socket.IO is connected, the player receives updates instantly. The polling interval is a fallback only.
