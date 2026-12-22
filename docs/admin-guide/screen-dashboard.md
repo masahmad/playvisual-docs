@@ -85,6 +85,27 @@ rotated shows within about a minute.
   mini PC, **Disable this screen…**. You can rotate or disable any screen of the same mini PC from here; the usual
   confirmation names the screen and its display.
 - **Not running** (below the picture): screens linked to this media player that don't run now.
+- While an action runs (split, merge, add, disable, rotate, restart) the picture is dimmed with a spinner and says what
+  is happening; it takes about a minute and the picture updates by itself.
+
+### Split a display into several screens
+
+On a mini PC media player (media player software 1.4.0 or later) one TV or monitor can show **2, 3 or 4 screens**,
+each with its own playlist — for example a menu in one half and offers in the other.
+
+1. **••• Actions → ⊞ Split display…** on the screen whose display you want to split.
+2. Pick a layout — **Side by side**, **Top and bottom**, **Three across** or **Four (2 × 2)**. The chosen one has a ✓.
+   The screen you split keeps area **1**.
+3. **Split display**. The new screens start in about a minute and show **claim codes** — link them in **Screens** and
+   give each a playlist.
+
+- A layout that would give the media player more than **4 screens** in total is greyed out, with the reason. (To split
+  a TV into four on a media player that also runs a monitor, disable the monitor's screen first.)
+- **Four (2 × 2)** uses the display's **4K** mode when it has one, so each quarter is full HD. The other layouts keep
+  HD, so content is shown smaller in each part.
+- A split display can't be rotated, and its parts can't be disabled one by one: use **⊟ Merge back to one screen…**.
+  Merging stops the other screens on that display; they keep their pairing and playlist for the next split.
+- Split screens are also handy for trying out several screens on one monitor.
 
 Browser-played screens have no media player, so they have no Screen layout.
 
@@ -132,7 +153,7 @@ restarting" — wording from the media player software).
 |--------|--------------|
 | **Add screen…** | Starts another screen on a TV or monitor that is connected to the media player but not used yet. The new screen shows a claim code — link it in **Screens** |
 | **Disable this screen…** | Switches this screen off (its TV or monitor goes to standby). It keeps its pairing and playlist, so **Add screen** on the same connection brings it back — a disabled screen's dashboard links to another screen of the media player to do that from. The media player's only screen can't be disabled |
-| **Rotate screen…** | Rotates this screen (it restarts, about 20 s) |
+| **Rotate screen…** | Rotates this screen (it restarts, about 20 s). Not on a split display |
 | **Restart media player** | Restarts the whole media player — **every screen on it** goes dark for about a minute |
 | **Update software…** | Updates the media player — every screen on it restarts once |
 
