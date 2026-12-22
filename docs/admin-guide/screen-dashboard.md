@@ -73,18 +73,27 @@ cables. It follows the media player as it changes: a display plugged in or unplu
 rotated shows within about a minute.
 
 - **Media player** (left): a mini PC or a Raspberry Pi, **Online** or not, with **Restart…** and **Update…** (or
-  **Up to date ✓**).
+  **Up to date ✓**) — and on a mini PC, **＋ Add screen…**.
 - **Screens** (middle): one card per screen with its playlist and whether it is online. The screen whose dashboard you're
   on glows and says **THIS SCREEN**. Click another screen's name to open its dashboard.
 - **Displays** (right): each TV or monitor with its name, resolution and orientation (a rotated one is drawn upright).
   The cable between a screen and its display is labelled with the connection, e.g. **HDMI-4**.
 - **On / standby**: shown when the display reports it (Raspberry Pis, over HDMI-CEC). Most mini PCs can't see it, so
   they say **on / off not known**.
-- **＋ Add screen…** appears on a display that is connected to a mini PC but has no screen yet.
+- **＋ Add screen…** (under the mini PC, and on a display that is connected but has no screen yet) starts a screen on a
+  free display. With media player software 1.4.1 or later it asks **which screen**: one of the screens that aren't
+  running (it comes back with its playlist) or **a new screen** (it shows a claim code to link in **Screens**). If every
+  display already shows a screen, it says so and how to show more (connect another display, split one, or show another
+  screen here).
 - **••• Actions** on a screen: **Open its dashboard**, **Rotate screen…**, **Restart screen** (this screen) and, on a
-  mini PC, **Disable this screen…**. You can rotate or disable any screen of the same mini PC from here; the usual
-  confirmation names the screen and its display.
-- **Not running** (below the picture): screens linked to this media player that don't run now.
+  mini PC, **⇄ Show another screen here…** (1.4.1), **Split display…** and **Disable this screen…**. You can act on any
+  screen of the same mini PC from here; the dialog says what will happen.
+- **Show another screen here** swaps what a display shows in one step: the screen there stops (it keeps its playlist
+  and appears under *Not running*) and the one you choose starts in its place. It also works on a media player's only
+  screen. If you swap the screen whose dashboard you're on, that dashboard goes offline — open the new screen from **Screens**.
+- **Not running** (below the picture): screens linked to this media player that don't run now — **▶ Start…** starts one
+  on a free display (1.4.1).
+- **ⓘ How this works** (top right) explains these in five lines.
 - While an action runs (split, merge, add, disable, rotate, restart) the picture is dimmed with a spinner and says what
   is happening; it takes about a minute and the picture updates by itself.
 

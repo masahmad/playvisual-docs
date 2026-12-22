@@ -72,7 +72,14 @@ A small picture beside each screen's name in the list shows what plays it (hover
 The same picture, larger and with its name (e.g. *Raspberry Pi 5 · software 1.2.4*), is at the top of each
 [screen's dashboard](screen-dashboard.md).
 
-In the **Provisioning** column, a green **✓** means the screen's media player is approved.
+A revoked media player shows its picture faded with a red line; a screen nothing plays yet shows a dashed **?**.
+
+Each row's buttons: **▶** preview its playlist, **☰** go to its playlist, the bars open its
+[dashboard](screen-dashboard.md), and the bin deletes the screen. Deleting a screen also removes it from every admin's
+home page.
+
+When you edit a screen, the panels on the right (**Health card**, **Monitoring**, **Browser link**, **Kill switch**,
+**Hardware / provisioning**) start folded, each with its state in the header — click a header to open it.
 
 ---
 
