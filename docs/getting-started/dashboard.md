@@ -12,8 +12,8 @@ The top navbar is always visible. It contains:
 |---------|-------------|
 | PlayVisual logo | Returns to Home |
 | **Users** icon | Jump to User Administration |
-| **Devices** icon | Jump to Device Administration |
-| **Pending** icon | Devices awaiting approval |
+| **Screens** icon | Jump to Screen Administration |
+| **Pending** icon | Screens awaiting approval |
 | **Playlists** icon | Jump to Playlist Administration |
 | **Media Studio** icon | Jump to Media Studio (library + AI) |
 | Language selector | Switch the interface language |
@@ -37,8 +37,28 @@ The dashboard is role-dependent.
 
 ### Admin home
 
-- Quick-link cards to Devices, Users, Playlists, Media Studio
+- Quick-link cards to Screens, Users, Playlists, Media Studio
 - Any pending notifications (e.g. Google Sheets setup requests)
+- **Health cards** for the screens you've pinned (below)
+
+---
+
+## Health cards
+
+A health card is a live summary of one screen, on your home page. Pin up to **6** screens (superadmins 12) with the
+**health card** icon next to a screen in **Screens**; remove one with **×** on its card.
+
+Each card shows:
+
+- **Online**, **Stale** (late checking in) or **Offline**, and when the screen was last heard from
+- the client, what's playing, and a 24-hour availability bar
+- **Temperature** and **CPU** with small graphs, plus memory, FPS and latency
+- the network: IP address with Wi-Fi signal, or **Ethernet**
+- warnings in amber or red (too hot, busy, weak signal, throttling, errors)
+
+When a screen goes offline, its card turns grey and keeps its last known values. Use the filters (**All**, **Online**,
+**Offline**, **Warnings**) to find a screen quickly, and click a card to open its
+[Screen Dashboard](../admin-guide/screen-dashboard.md).
 
 ---
 
@@ -52,4 +72,4 @@ You can change the colour theme of the admin interface under **Settings → Appe
 
 - [Manage playlists and templates](../admin-guide/playlists.md)
 - [Upload and organise media](../media-library/index.md)
-- [Register a new device](../player-setup/registering.md)
+- [Register a new screen](../player-setup/registering.md)

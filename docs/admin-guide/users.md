@@ -30,8 +30,8 @@ The user can now log in with those credentials.
 
 | Role | Description |
 |------|-------------|
-| **Admin** | Full access to that client's data, users, devices and playlists |
-| **Moderator** | Can edit existing playlists but cannot manage users or devices |
+| **Admin** | Full access to that client's data, users, screens and playlists |
+| **Moderator** | Can edit existing playlists but cannot manage users or screens |
 
 See [Roles & Permissions](../getting-started/roles.md) for the full breakdown.
 

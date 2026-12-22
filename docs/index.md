@@ -4,7 +4,7 @@ Welcome to the PlayVisual documentation. Use the navigation above to find what y
 
 ## What is PlayVisual?
 
-PlayVisual is a **digital signage platform** that lets you design, schedule and display content across a network of screens. Admins build playlists of widget-based templates; player devices pull those playlists and render them in real time.
+PlayVisual is a **digital signage platform** that lets you design, schedule and display content across a network of screens. Admins build playlists of widget-based templates; player screens pull those playlists and render them in real time.
 
 ---
 
@@ -14,7 +14,7 @@ PlayVisual is a **digital signage platform** that lets you design, schedule and 
 
     - [Managing Clients](admin-guide/clients.md)
     - [Managing Users](admin-guide/users.md)
-    - [Managing Devices](admin-guide/devices.md)
+    - [Managing Screens](admin-guide/devices.md)
     - [Global Media Library](media-library/global-library.md)
     - [AI Studio](ai-studio/index.md)
 
@@ -37,4 +37,4 @@ PlayVisual is a **digital signage platform** that lets you design, schedule and 
 
 If you are new to PlayVisual, begin with [What is PlayVisual?](getting-started/what-is-playvisual.md) and then [Logging In](getting-started/logging-in.md).
 
-If you are setting up a display device, go to [Player & Device Setup](player-setup/index.md).
+If you are setting up a screen, go to [Player & Screen Setup](player-setup/index.md).

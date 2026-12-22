@@ -1,0 +1,161 @@
+# The Screen Dashboard
+
+Every screen has its own dashboard: whether it's online, what it's playing, how its hardware is doing, and buttons to
+fix common problems remotely.
+
+**To open it:** in **Screens**, click the screen's **Dashboard** button, or click the screen's **health card** on your
+home page. **Back** returns you to where you came from (**Back to Home** or **Back to Screens**). The **‹ ›** arrows at
+the top right step through your other online screens, client by client.
+
+!!! note
+    Some sections need recent **media player software**. On older media player software, or a screen played in a browser, they are
+    hidden or say what they need.
+
+---
+
+## The top of the page
+
+- **State**: **Online**, **Stale** (it's late checking in) or **Offline**, with when it was last heard from.
+- **Pills**: short warnings and facts at a glance. For example:
+    - **Monitored**, **Paused until …** or **Not monitored** (see [Managing Screens](devices.md#screens-that-are-off-on-purpose-monitoring));
+    - **Blanked** if the screen has been switched to black or the logo;
+    - **No display connected**, if nothing is plugged into the media player;
+    - **TV in standby** or **TV on another input**, if the TV is off or showing something else.
+- **24-hour availability**: one bar per hour, coloured by how often the screen checked in, with the times underneath.
+  The current hour is split into quarters.
+
+---
+
+## Live metrics
+
+Six tiles, updated live while the page is open: **Temperature**, **CPU**, **Memory**, **FPS** (how smoothly it's
+drawing), **Latency** (how quickly it reaches PlayVisual) and **Wi-Fi signal**. Each has a small graph of the last
+hour. Click **ⓘ** for what the numbers mean and why a new graph can take a minute to fill.
+
+If the screen is on an **Ethernet** cable, the Wi-Fi tile says **standby**. Wi-Fi may still be connected, but only as a
+backup.
+
+---
+
+## System Health
+
+- **Hardware**: the media player's model, operating system, processor, memory and disk. For a screen on a media player that runs
+  several screens, **Media player** shows that media player and its other screens (a green dot = online); click one to open its dashboard.
+  Updating the software on such a media player updates all of its screens.
+- **GPU & CPU**: graphics and processor details. A Raspberry Pi's **Throttled** code is explained in words, e.g.
+  "under-voltage". That usually means the power supply is too weak.
+- **Software**: the media player software's version (with **Update available** when a newer one is released), the **API** server
+  it is connected to, and the browser that plays your content (Chromium, or Chrome on Docker PCs). If the media player and
+  its player are connected to different servers, the API is shown in red with a warning: software updates and linking
+  a screen won't work until your installer fixes the media player's settings.
+- **Display**: each display connected to the media player, by name (e.g. "LG TV"), its resolution, and its **orientation**.
+  It also shows the TV's own status, if the TV supports HDMI-CEC:
+
+    | Shows | Means |
+    |-------|-------|
+    | **TV on · showing PlayVisual (HDMI 2)** | All good: the TV is on and showing your content |
+    | **TV on · HDMI 1** | The TV is on, but showing a different input: someone changed it |
+    | **TV in standby** | The TV is switched off (standby) |
+    | **no CEC (monitor)** | A computer monitor; these don't report their status |
+    | **TV doesn't answer CEC** | Turn on HDMI-CEC in the TV's settings (see [Media player Setup](../player-setup/kiosk.md#tv-status-hdmi-cec)) |
+
+    A display's **history** (plugged in, unplugged, swapped) is kept for 90 days.
+
+Click **ⓘ** on **GPU & CPU** or **Display** for an explanation of every value.
+
+---
+
+## Network
+
+Shows how the screen is connected: **Wi-Fi** (network name, signal, signal history) or **Ethernet**. If both are
+connected, the screen uses the cable, and the card says **Ethernet · Wi-Fi standby**.
+
+---
+
+## Player
+
+The **Playlist** card shows what's playing, with **Change playlist**. The other Player cards are folded to a one-line
+summary; click one to see the details. **Browser & Screen** shows the browser and the screen size the player reports.
+
+---
+
+## Remote Controls
+
+Buttons that act on the screen straight away, without anyone being on site:
+
+- **Playback**: previous / next template, and the slide timer.
+- **Player**: **Sync** (ask for a fresh status), **Poll now** (fetch the playlist now), **Screenshot**, **Reload** (reload the player page).
+- **Diagnostics**: **Debug** shows a technical panel on the screen itself; **Emit** sends an update to this page on
+  every template change.
+- **Reset & sign out**: clear the player's stored data, clear its automatic sign-in, or sign it out. Each one asks first.
+- **Media player** (media players only; **admins and superadmins**):
+
+| Button | What it does | The screen |
+|--------|--------------|------------|
+| **Rotate screen…** | Landscape, Portrait (left or right) or upside down. Also from **Change…** next to Orientation | blank for about 20 s |
+| **Restart screen** | Restarts this screen's player (its browser on the media player) | blank for about 20 s |
+| **Restart media player** | Restarts the whole media player — every screen on it | dark for about a minute, then back by itself |
+| **Forget Wi-Fi…** | Removes the saved Wi-Fi networks. **Only while the screen is on Ethernet**, so it can't take a screen offline | keeps playing on the cable |
+| **Update software…** | Installs the newest media player software over the internet. Available when the dashboard shows **Update available** next to the media player version | keeps playing |
+
+Each button asks before it acts, and the media player's answer appears as a notification (e.g. "Restart: Kiosk service
+restarting" — wording from the media player software).
+
+**Screens on a media player that runs several screens** (Docker, some Ubuntu PCs) — with media player software 1.3.0 or later:
+
+| Button | What it does |
+|--------|--------------|
+| **Add screen…** | Starts another screen on a TV or monitor that is connected to the media player but not used yet. The new screen shows a claim code — link it in **Screens** |
+| **Disable this screen…** | Switches this screen off (its TV or monitor goes to standby). It keeps its pairing and playlist, so **Add screen** on the same connection brings it back — a disabled screen's dashboard links to another screen of the media player to do that from. The media player's only screen can't be disabled |
+| **Rotate screen…** | Rotates this screen (it restarts, about 20 s) |
+| **Restart media player** | Restarts the whole media player — **every screen on it** goes dark for about a minute |
+| **Update software…** | Updates the media player — every screen on it restarts once |
+
+The result appears under the buttons (for example *screen2 added on HDMI-1*). Before 1.3.0 only **Restart screen** and
+**Update software…** are available on these screens.
+
+!!! info "Updating a media player"
+    When new media player software is released, **System Health** shows **Update available** next to the software version.
+    **Update software…** shows what is new and asks before it starts. Progress appears under the Media player buttons
+    (for example *Downloading…*, then *Updated 1.2.0 → 1.2.1*), and the result is added to **Screen events**. The
+    screen keeps playing while the media player updates. If the new version doesn't start properly, the media player goes back to
+    the previous one by itself within about 2 minutes, and Screen events shows *update failed — rolled back*.
+    Media players with software older than 1.2.0 need one update by your installer before this button works.
+
+    If **Update software…** ends with *No answer from the media player*, the screen is still showing an older page of the
+    player: use **Player → Reload** on its dashboard, then try again. (This happens once, on screens that kept
+    running through a PlayVisual update.)
+
+!!! warning "Forget Wi-Fi"
+    After forgetting Wi-Fi, the screen only has its cable. If the cable is unplugged later, the media player opens its **Wi-Fi
+    setup hotspot** the next time it starts, so that someone on site can connect it again.
+
+---
+
+## Notifications and Screen events
+
+**Notifications** lists the messages the screen has sent while the page is open. Filter them with **All**,
+**Template changes** or **Errors**.
+
+**Screen events** is the screen's history, kept for **90 days**, newest first:
+
+| Icon | Event |
+|------|-------|
+| ⚙ | A media player action: who asked, and the answer (**✓ done**, **✕ refused**, **waiting…**, or **no answer**) |
+| 📺 | The TV went to standby, was switched on, changed input, or came back to PlayVisual |
+| 🖥 | A display was plugged in, unplugged or swapped |
+| ⏻ | The screen was offline, e.g. "Offline 34 min (09:40–10:14)" |
+| ⚠ / ✓ | A media player problem started or was fixed (e.g. the media player service stopped answering, throttling) |
+| ⬆ | The media player software was updated (e.g. 1.1.9 → 1.1.10) |
+| ⬛ | The screen was blanked or restored, by whom and why |
+| ▶ | A different playlist was assigned, and by whom |
+
+Screen events update by themselves while the page is open. Moderators can see them, but can't use the media player buttons.
+
+---
+
+## Further reading
+
+- [Managing Screens](devices.md)
+- [Media player Setup](../player-setup/kiosk.md)
+- [Troubleshooting](../player-setup/troubleshooting.md)

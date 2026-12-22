@@ -1,6 +1,6 @@
 # Playlists & Templates
 
-A **playlist** is a sequence of templates (slides) that a device plays in a loop. Each template contains one or more **widgets** that display content.
+A **playlist** is a sequence of templates (slides) that a screen plays in a loop. Each template contains one or more **widgets** that display content.
 
 ---
 
@@ -58,7 +58,7 @@ See [Widget Configuration](widgets.md) for details on each widget type.
 
 ## Publishing a playlist
 
-Changes are **auto-saved** as you work. Connected devices running that playlist receive updates in real time via Socket.IO — there is no manual publish step.
+Changes are **auto-saved** as you work. Connected screens running that playlist receive updates in real time via Socket.IO — there is no manual publish step.
 
 ---
 
@@ -70,7 +70,7 @@ Click the **copy** icon on a playlist row to clone it. Useful for creating varia
 
 ## Deleting a playlist
 
-Click the **delete** icon. Devices assigned to the deleted playlist will stop displaying content until reassigned.
+Click the **delete** icon. Screens assigned to the deleted playlist will stop displaying content until reassigned.
 
 ---
 
@@ -79,4 +79,4 @@ Click the **delete** icon. Devices assigned to the deleted playlist will stop di
 - [Generating Playlists with AI](ai-playlists.md)
 - [Widget Configuration](widgets.md)
 - [Google Sheets Integration](gsheet.md)
-- [Managing Devices](devices.md)
+- [Managing Screens](devices.md)

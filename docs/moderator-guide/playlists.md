@@ -20,7 +20,7 @@ As a Moderator, you can edit the content of existing playlists but cannot create
 
 Make your changes in **Form View** — see [Widget Configuration](../admin-guide/widgets.md) for field-by-field guidance.
 
-Changes are saved automatically. Connected devices receive updates in real time.
+Changes are saved automatically. Connected screens receive updates in real time.
 
 ---
 

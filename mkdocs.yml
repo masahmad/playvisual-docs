@@ -68,6 +68,7 @@ nav:
     - Managing Clients: admin-guide/clients.md
     - Managing Users: admin-guide/users.md
     - Managing Devices: admin-guide/devices.md
+    - The Screen Dashboard: admin-guide/screen-dashboard.md
     - Playlists & Templates: admin-guide/playlists.md
     - Generating Playlists with AI: admin-guide/ai-playlists.md
     - Widget Configuration: admin-guide/widgets.md
