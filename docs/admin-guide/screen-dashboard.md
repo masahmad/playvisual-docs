@@ -44,7 +44,7 @@ backup.
   Updating the software on such a media player updates all of its screens.
 - **GPU & CPU**: graphics and processor details. A Raspberry Pi's **Throttled** code is explained in words, e.g.
   "under-voltage". That usually means the power supply is too weak.
-- **Software**: the media player software's version (with **Update available** when a newer one is released), the **API** server
+- **Software**: the media player software's version (with **Update available** when a newer one is released — it shows within about a minute, or click **Check for updates** beside the version to look now), the **API** server
   it is connected to, and the browser that plays your content (Chromium, or Chrome on Docker PCs). If the media player and
   its player are connected to different servers, the API is shown in red with a warning: software updates and linking
   a screen won't work until your installer fixes the media player's settings.
