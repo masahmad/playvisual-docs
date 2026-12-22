@@ -40,8 +40,9 @@ backup.
 ## System Health
 
 - **Hardware**: the media player's model, operating system, processor, memory and disk. For a screen on a media player that runs
-  several screens, **Media player** shows that media player and its other screens (a green dot = online); click one to open its dashboard.
-  Updating the software on such a media player updates all of its screens.
+  several screens, **Media player** shows that media player and the screens it runs (a green dot = online); click one to open its dashboard.
+  **Not running** lists screens linked to that media player that don't run now: disabled, or left over from an earlier layout
+  (bring one back with **Add screen**, or delete old ones in **Screens**). Updating the software on such a media player updates all of its screens.
 - **GPU & CPU**: graphics and processor details. A Raspberry Pi's **Throttled** code is explained in words, e.g.
   "under-voltage". That usually means the power supply is too weak.
 - **Software**: the media player software's version (with **Update available** when a newer one is released — it shows within about a minute, or click **Check for updates** beside the version to look now), the **API** server
@@ -62,6 +63,30 @@ backup.
     A display's **history** (plugged in, unplugged, swapped) is kept for 90 days.
 
 Click **ⓘ** on **GPU & CPU** or **Display** for an explanation of every value.
+
+---
+
+## Screen layout
+
+A picture of the screen's **media player**, the **screens** it runs and the **displays** they play on, joined by their
+cables. It follows the media player as it changes: a display plugged in or unplugged, a screen added, disabled or
+rotated shows within about a minute.
+
+- **Media player** (left): a mini PC or a Raspberry Pi, **Online** or not, with **Restart…** and **Update…** (or
+  **Up to date ✓**).
+- **Screens** (middle): one card per screen with its playlist and whether it is online. The screen whose dashboard you're
+  on glows and says **THIS SCREEN**. Click another screen's name to open its dashboard.
+- **Displays** (right): each TV or monitor with its name, resolution and orientation (a rotated one is drawn upright).
+  The cable between a screen and its display is labelled with the connection, e.g. **HDMI-4**.
+- **On / standby**: shown when the display reports it (Raspberry Pis, over HDMI-CEC). Most mini PCs can't see it, so
+  they say **on / off not known**.
+- **＋ Add screen…** appears on a display that is connected to a mini PC but has no screen yet.
+- **••• Actions** on a screen: **Open its dashboard**, **Rotate screen…**, **Restart screen** (this screen) and, on a
+  mini PC, **Disable this screen…**. You can rotate or disable any screen of the same mini PC from here; the usual
+  confirmation names the screen and its display.
+- **Not running** (below the picture): screens linked to this media player that don't run now.
+
+Browser-played screens have no media player, so they have no Screen layout.
 
 ---
 
