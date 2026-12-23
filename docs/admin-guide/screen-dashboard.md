@@ -187,6 +187,24 @@ The result appears under the buttons (for example *screen2 added on HDMI-1*). Be
 
 ---
 
+## Proof of play
+
+What the screen played and for how long — your proof for customers and advertisers. Every screen records each template
+it shows **while it plays, also when it's offline**, and sends the records when it's back online; nothing is lost and
+nothing is counted twice.
+
+- **Period:** Today, 7 days, 30 days, This month, or **Dates…** for your own range.
+- **Group by:** Day, Week or Month.
+- **Totals:** time played and times shown for the period — and, when it happened, time the **display was in standby**
+  (reported by the TV over HDMI-CEC; not counted as played) and time the screen was **blanked** (kill switch).
+- **Per period:** a bar for the time played, then each playlist and template — times shown, time on screen and its
+  share of the period.
+- **⇩ CSV** downloads the report as a spreadsheet.
+
+Days follow the screen's own time zone. Records are kept 90 days and the daily totals 2 years.
+
+---
+
 ## Notifications and Screen events
 
 **Notifications** lists the messages the screen has sent while the page is open. Filter them with **All**,

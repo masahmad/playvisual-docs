@@ -79,8 +79,8 @@ Each row's buttons: **▶** preview its playlist, **☰** go to its playlist, th
 home page.
 
 The edit form has the screen's **name**, **location**, **client**, **playlist** and **check-in interval** (chosen from a
-list — how often it checks for changes if its live connection drops) and **Store template playback metrics**. (Each
-client's preview screen is made automatically with the client.) The **owner** (the screen's sign-in account) appears only for screens played in a browser with a sign-in.
+list — how often it checks for changes if its live connection drops). Each client's preview screen is made automatically
+with the client, and every screen records what it plays — see [Proof of play](screen-dashboard.md#proof-of-play). The **owner** (the screen's sign-in account) appears only for screens played in a browser with a sign-in.
 
 When you edit a screen, the panels on the right (**Health card**, **Monitoring**, **Browser link**, **Kill switch**,
 **Hardware / provisioning**) start folded, each with its state in the header — click a header to open it.
