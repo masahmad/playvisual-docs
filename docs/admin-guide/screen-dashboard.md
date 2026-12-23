@@ -26,6 +26,35 @@ the top right step through your other online screens, client by client.
 
 ---
 
+## Finding your way
+
+A bar of **sections** under the top of the page — Live, Health, Screen layout, Network, Playlist, Remote controls,
+Activity, Proof of play, Details — stays at the top as you scroll: click one to glide to it; the section you're in is
+highlighted. Once you've scrolled down, a round **↑** button (bottom right) takes you back to the top.
+
+## Availability · 24 h
+
+The strip shows each of the last 24 hours: **Online** (green), **Degraded** (amber — fewer check-ins than expected)
+or **Offline** (red). **Click an hour** for what happened in it:
+
+- **In one line** — whether the hour was fine, in plain words (e.g. *"Lost connection for 11 min but kept playing —
+  viewers wouldn't have noticed"*), then four figures: **Connected** (check-ins received out of expected),
+  **Playing** (share of the hour with something on screen), **Offline** (minutes) and **Longest silence** (the longest
+  stretch with no check-in; *normal* when it's just the gap between check-ins). Use **‹ ›** to step hour by hour.
+- **The hour at a glance** — two bars across the hour, with times at each quarter:
+  **Connection** in 5-minute blocks (green = heard from, amber = some check-ins missed, red = not heard from) with
+  offline periods marked, and **Playback** showing exactly when it was playing, in display standby or blanked — red
+  stripes over playback mean it kept playing while offline. Hover any part for its times.
+- **Connection** — check-ins received against those expected, and when the screen was offline. A *check-in* is the
+  screen asking PlayVisual for changes, once every check-in interval (e.g. every 2 minutes = about 30 an hour);
+  **0 of 30** means it wasn't heard from at all that hour — switched off, no network, or restarting.
+- **Did it keep playing?** — what played that hour and for how long. If the screen couldn't reach PlayVisual, it says
+  how long it **kept playing anyway** (recorded on the screen and delivered when it reconnected) — so "offline" usually
+  means *no news*, not *a blank screen*. If nothing was recorded, the screen may have been switched off.
+- **What happened** — display unplugged, TV in standby, playlist changed, blanked, software updated…
+
+---
+
 ## Live metrics
 
 Six tiles, updated live while the page is open: **Temperature**, **CPU**, **Memory**, **FPS** (how smoothly it's
