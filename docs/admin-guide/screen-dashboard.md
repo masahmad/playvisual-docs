@@ -176,6 +176,16 @@ Buttons that act on the screen straight away, without anyone being on site:
   included (media player software 1.5.0 or later). Under the picture it says how it was taken; **⚠ Re-drawn by the
   player** means the screen couldn't take it (an older media player, or a screen playing in an ordinary browser), so
   videos and embedded pages may be missing. **Full size** enlarges it; **Download** saves it as a picture.
+
+## Recent screenshots
+
+Switch on **Keep recent screenshots (7 days)** in the screen's settings (media player software 1.6.0 or later), and
+the screen keeps a picture of each template as it plays — at most one an hour per template, and even while it is
+offline (they arrive when it reconnects). The dashboard's **Recent screenshots** card shows the latest three; click one
+to see it full size. **Browse all** opens every picture of the last 7 days, day by day: pick a day, the pictures are
+grouped by hour (newest first), **All templates** narrows them to one template, and in the full-size view ‹ › (or the
+arrow keys) step through the day; **Open** shows the picture in a new tab to save it. Clicking an hour on the availability strip shows the pictures taken in that hour. Pictures are
+deleted after 7 days, and only your screen's admins can see them.
 - **Diagnostics**: **Debug** shows a technical panel on the screen itself; **Emit** sends an update to this page on
   every template change.
 - **Reset & sign out**: clear the player's stored data, clear its automatic sign-in, or sign it out. Each one asks first.

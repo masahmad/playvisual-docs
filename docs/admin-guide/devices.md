@@ -80,7 +80,8 @@ home page.
 
 The edit form has the screen's **name**, **location**, **client**, **playlist** and **check-in interval** (chosen from a
 list — how often it checks for changes if its live connection drops). Each client's preview screen is made automatically
-with the client, and every screen records what it plays — see [Proof of play](screen-dashboard.md#proof-of-play). The **owner** (the screen's sign-in account) appears only for screens played in a browser with a sign-in.
+with the client, and every screen records what it plays — see [Proof of play](screen-dashboard.md#proof-of-play). **Keep recent screenshots (7 days)** makes a media player keep a picture of each template as it plays — see
+[Recent screenshots](screen-dashboard.md#recent-screenshots). The **owner** (the screen's sign-in account) appears only for screens played in a browser with a sign-in.
 
 When you edit a screen, the panels on the right (**Health card**, **Monitoring**, **Browser link**, **Kill switch**,
 **Hardware / provisioning**) start folded, each with its state in the header — click a header to open it.
