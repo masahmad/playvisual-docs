@@ -35,7 +35,8 @@ highlighted. Once you've scrolled down, a round **↑** button (bottom right) ta
 ## Availability · 24 h
 
 The strip shows each of the last 24 hours: **Online** (green), **Degraded** (amber — fewer check-ins than expected)
-or **Offline** (red). **Click an hour** for what happened in it:
+or **Offline** (red). **Click an hour** for what happened in it (on the home page, clicking an hour of a screen's health card
+opens its dashboard with that hour):
 
 - **In one line** — whether the hour was fine, in plain words (e.g. *"Lost connection for 11 min but kept playing —
   viewers wouldn't have noticed"*), then four figures: **Connected** (check-ins received out of expected),
@@ -268,6 +269,7 @@ Days follow the screen's own time zone. Records are kept 90 days and the daily t
 | ⬆ | The media player software was updated (e.g. 1.1.9 → 1.1.10) |
 | ⬛ | The screen was blanked or restored, by whom and why |
 | ▶ | A different playlist was assigned, and by whom |
+| 📶 | The network changed: switched between cable and Wi-Fi, lost internet access (after 2 minutes without it) or got it back, or the Wi-Fi signal became weak / good again |
 
 Screen events update by themselves while the page is open. Moderators can see them, but can't use the media player buttons.
 
