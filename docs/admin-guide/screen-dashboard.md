@@ -75,7 +75,10 @@ backup.
 - **GPU & CPU**: graphics and processor details. A Raspberry Pi's **Throttled** code is explained in words, e.g.
   "under-voltage". That usually means the power supply is too weak.
 - **Software**: the media player software's version (with **Update available** when a newer one is released — it shows within about a minute, or click **Check for updates** beside the version to look now), the **API** server
-  it is connected to, and the browser that plays your content (Chromium, or Chrome on Docker PCs). If the media player and
+  it is connected to, and the browser that plays your content (Chromium, or Chrome on Docker PCs) — with **✔ tested**
+  when it is the version that media player software was tested with, or **⚠ not the tested version** (features may
+  behave differently; your installer can bring it back in line). **Screenshots** says whether the screen takes its own
+  screenshots. If the media player and
   its player are connected to different servers, the API is shown in red with a warning: software updates and linking
   a screen won't work until your installer fixes the media player's settings.
 - **Display**: each display connected to the media player, by name (e.g. "LG TV"), its resolution, and its **orientation**.
@@ -169,6 +172,10 @@ Buttons that act on the screen straight away, without anyone being on site:
 
 - **Playback**: previous / next template, and the slide timer.
 - **Player**: **Sync** (ask for a fresh status), **Poll now** (fetch the playlist now), **Screenshot**, **Reload** (reload the player page).
+  **Screenshot** shows what is on the screen right now — taken on the screen itself, videos and embedded pages
+  included (media player software 1.5.0 or later). Under the picture it says how it was taken; **⚠ Re-drawn by the
+  player** means the screen couldn't take it (an older media player, or a screen playing in an ordinary browser), so
+  videos and embedded pages may be missing. **Full size** enlarges it; **Download** saves it as a picture.
 - **Diagnostics**: **Debug** shows a technical panel on the screen itself; **Emit** sends an update to this page on
   every template change.
 - **Reset & sign out**: clear the player's stored data, clear its automatic sign-in, or sign it out. Each one asks first.
