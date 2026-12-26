@@ -39,6 +39,10 @@ The **Screens** list shows all approved screens:
 | Last seen | Timestamp of last successful ping |
 | Status | Online / Offline |
 
+Next to the filters, **Updated 21:04 ⟳** shows when the list was last loaded. Lists update by themselves when
+something changes, but if a list ever looks out of date, click **⟳** to load it again. The **Playlists**, **Users**
+and **Clients** lists have the same button.
+
 ---
 
 ## A screen's dashboard
