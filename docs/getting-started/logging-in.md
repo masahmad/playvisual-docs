@@ -11,6 +11,14 @@ The login page asks for:
 
 Click **Sign In**.
 
+If the email or password is wrong you see **Wrong email or password** — PlayVisual doesn't say which, so nobody can
+find out whose email has an account.
+
+!!! note "Too many sign-in attempts"
+    After several wrong passwords in a row, signing in to that account is paused for about **15 minutes**, and the page
+    says how long to wait. This protects your account from someone guessing the password. Wait, then try again — or
+    ask your administrator to set a new password.
+
 !!! tip "Forgot your password?"
     Contact your administrator to reset your password. Self-service password reset is not currently available.
 
@@ -35,6 +43,14 @@ PlayVisual supports multiple languages. Click the language selector (flag icon) 
 ## Logging out
 
 Click **LogOut** in the top-right corner of the navbar.
+
+### Sign out everywhere
+
+If you signed in on a shared or borrowed computer, or think someone else may be using your account, open your
+**profile** (your name in the navbar) and click **Sign out everywhere**. It ends your sign-in on **every** computer,
+phone and browser, including the one you're using — sign in again where you need to.
+
+You are also signed out everywhere automatically when your password, role or clients change.
 
 !!! warning
     Sessions expire automatically after a period of inactivity. If you see the login page unexpectedly, your session has timed out — log in again.
