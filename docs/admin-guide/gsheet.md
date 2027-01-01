@@ -7,8 +7,10 @@ instead of typing it into the widget. Edit the sheet, and the screens playing it
 
 ## How it works
 
-- Each client gets **its own Google spreadsheet**, set up by PlayVisual and shared with the client's email address.
-  A client can have up to three spreadsheets.
+- Each client gets **its own Google spreadsheet**, set up by PlayVisual and shared with the client's **admins and
+  moderators** so they can edit it. A client can have up to three spreadsheets.
+- To edit a spreadsheet, a person needs a **Google account for their email address**. It doesn't have to be Gmail:
+  a work email can be made a Google account ([how](https://support.google.com/accounts/answer/27441)).
 - A spreadsheet has **tabs**. Each widget reads one tab, so one spreadsheet can feed many widgets: a stock list on
   one tab, a menu on another, opening times on a third.
 - When someone edits a tab, the screens showing it **update within a few seconds** (once live updates are switched
@@ -18,10 +20,10 @@ instead of typing it into the widget. Edit the sheet, and the screens playing it
 
 ## Getting a spreadsheet for a client
 
-1. Open the client (**Clients** → the client) and make sure it has an **email address**. It must be a Google
-   account: that address gets edit access to the spreadsheet.
+1. Open the client (**Clients** → the client).
 2. Click **Request SA to setup GSheet**. Your Superadmin is notified.
-3. The Superadmin creates the spreadsheet. The client's email address receives a message with a link to it.
+3. The Superadmin creates the spreadsheet. It's shared with the client's admins and moderators, and each admin gets
+   an email with a link to it. The message on screen says who can edit it, and who has **no Google account yet**.
 4. **Switch on live updates once:** open the spreadsheet, wait for the **PlayVisual** menu to appear in the menu
    bar, and click **PlayVisual → Enable Live Updates**. Google asks for permission the first time; allow it.
 5. Optional check: **PlayVisual → Test Live Updates** shows whether PlayVisual received the update.
@@ -61,8 +63,14 @@ The **gSheets** tab in the playlist editor (and the **Google Sheets** page) list
     - **⚠ Old script** — the spreadsheet still has an older PlayVisual script: ask your Superadmin to update it;
     - **Live updates: off** — not switched on yet: open the spreadsheet → **PlayVisual → Enable Live Updates**.
 - **Remove** an unused tab from PlayVisual's list (the tab itself stays in Google Sheets).
-- **Share with people:** give an admin or moderator of the client edit access to the spreadsheet. Their email
-  address must be verified first.
+- **Share with people:** shows who can edit the spreadsheet. Admins and moderators of the client get access
+  automatically once their email address is verified, and lose it when they're removed from the client. Each person
+  shows one of:
+    - **Can edit**;
+    - **No Google account yet** — they need a Google account for that email address. PlayVisual checks again every
+      day; click **Check again** once they've made one. Until then, their admin updates the sheet for them;
+    - **Email not verified** — they get access once it's verified;
+    - **Removed by an admin** — click **Share again** to give access back.
 
 ---
 
@@ -87,4 +95,4 @@ Screens keep playing while this happens; the new content appears without a page 
 | Edits take minutes to appear | The spreadsheet's **Live updates** status in the gSheets tab; then **PlayVisual → Test Live Updates** in the spreadsheet. If the **PlayVisual** menu is missing, reload the spreadsheet |
 | Prices or other formula values are slow to change | Up to a few minutes is expected (see the table above). A tab marked **↻ every 2 min** is being refreshed; a new tab is checked within a day |
 | A new tab isn't in **Select Sheet** | Ask your Superadmin to click **Sync New Tabs** on the client page |
-| The client can't open the spreadsheet | The client's email address must be a Google account; ask your Superadmin to check the address on the client page |
+| Someone can't open the spreadsheet | Check their status under **Share with people**. **No Google account yet**: they need a Google account for the email address PlayVisual has for them (it doesn't have to be Gmail), then **Check again** |
