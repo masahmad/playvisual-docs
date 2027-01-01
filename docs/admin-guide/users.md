@@ -41,6 +41,12 @@ See [Roles & Permissions](../getting-started/roles.md) for the full breakdown.
 
 Click the edit icon on a user row to change their name, password or role.
 
+!!! note "Password rules"
+    A password needs **at least 12 characters**. It can't be the person's email address or username, or a password
+    known from data breaches (PlayVisual checks this privately: the password itself is never sent anywhere). A short
+    phrase of a few words works well, for example *quiet river lantern*. Existing passwords keep working until they
+    are changed.
+
 ---
 
 ## Deleting a user
