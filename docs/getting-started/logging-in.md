@@ -19,6 +19,25 @@ find out whose email has an account.
     says how long to wait. This protects your account from someone guessing the password. Wait, then try again — or
     ask your administrator to set a new password.
 
+### Sign in with Google
+
+Below the password form, click **Sign in with Google** and choose the Google account for **the same email address** as
+your PlayVisual account. PlayVisual doesn't create accounts this way — if no account uses that email you see **No
+PlayVisual account uses …**; ask your administrator to add you, or sign in with your password.
+
+Your Google account doesn't have to be Gmail: you can
+[create a Google account with your work email](https://support.google.com/accounts/answer/27441). You need one anyway
+to edit your clients' Google Sheets.
+
+### Connect your Google account
+
+If you sign in with a password, a blue bar may ask you to **Connect your Google account**. Click **Connect** (or open
+your **profile** → **Google account**) and choose the Google account for your PlayVisual email. Any client sheet that
+was waiting for you is shared at once. **Not now** hides the bar for a week.
+
+The **Users** page shows each person's **Google** status: **Connected**, **Has sheet access**, **No Google account yet**
+or **Not checked**.
+
 !!! tip "Forgot your password?"
     Contact your administrator to reset your password. Self-service password reset is not currently available.
 
